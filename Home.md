@@ -57,7 +57,7 @@ LDAP it's not necessary to deploy Jovial, but you will need a system of authenti
 
 ## JupyterHub
 
-We deploy JupyterHub like an application in Kubernetes, to do this we made a [yhalm](https://github.com/ChileanVirtualObservatory/jovial.chivo.cl/blob/master/hub/deploy-hub.yaml) that describe all that is needed by JupyterHub to run as a service in Kubernetes.
+We deploy JupyterHub like an application in Kubernetes, to do this we made a [yaml](https://github.com/ChileanVirtualObservatory/jovial.chivo.cl/blob/master/hub/deploy-hub.yaml) that describe all that is needed by JupyterHub to run as a service in Kubernetes.
 
 * Note: the sub-network 10.100.0.0/16 is the network made it with Flanneld.
 
