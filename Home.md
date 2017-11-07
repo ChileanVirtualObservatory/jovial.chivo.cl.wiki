@@ -1,4 +1,4 @@
-#Welcome to Jovial fucking astronomers
+# Welcome to Jovial 
 
 # Comprehensive guide step by step how to deploy Jovial
 
