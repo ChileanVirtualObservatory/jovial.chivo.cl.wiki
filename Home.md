@@ -24,6 +24,7 @@ do data analysis in an isolated and private persistent environment.
 
 The next figure illustrates the general architecture
 
+
 ## Firsts steps
 ### Kubeadm and Kubernetes basic
 
@@ -31,6 +32,7 @@ The first step is deploying Kubernetes. This is a complicated task if you want t
 but is easy with Kubeadm. [This guide](https://kubernetes.io/docs/setup/independent/create-cluster-kubeadm/) will teach you how to install Kubeadm and how to make a Kubernete cluster.
 * Note: In our implementation, we use Flanneld as our network plug-in and we created a namespace called jovial where the Jupyterhub server and the users' pods where allocated
 #Kubernetes post-installation task
+
 
 ## Files and users
 ### File system
@@ -45,10 +47,11 @@ mount _OSS1_server_address_@o2ib:_OSS2_server_address_@o2ib:/lustrefs /mnt/lustr
 
 * Note:  we mounted in /mnt/lustrefs all lustre data, the users' home are in /mnt/lustrefs/users/home/. This information will be used by JupyterHub later.
 
-# Users
+### Users
 
 Users are managed by LDAP, in [this guide](https://www.openldap.org/doc/admin24/OpenLDAP-Admin-Guide.pdf) you'll learn about how to install and manage users with it.
 
 LDAP it's not necessary to deploy Jovial, but you will need a system of authentication supported by JupyterHub which attach users with them files by UID and can be used across all nodes (we encourage LDAP for this purpose) 
+
 
 ## JupyterHub
