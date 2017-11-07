@@ -61,3 +61,8 @@ We deploy JupyterHub like an application in Kubernetes, to do this we made a [yh
 
 * Note: the sub-network 10.100.0.0/16 is the network made it with Flanneld.
 
+To deploy it use:
+
+```
+kubectl create -f _jupyterhub_yaml_name_.yaml
+```
