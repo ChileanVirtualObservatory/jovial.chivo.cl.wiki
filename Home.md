@@ -47,7 +47,7 @@ mount _OSS1_server_address_@o2ib:_OSS2_server_address_@o2ib:/lustrefs /mnt/lustr
 
 # Users
 
-Users are managed by LDAP, in [this guide](https://www.openldap.org/doc/admin24/OpenLDAP-Admin-Guide.pdf) tou'll learn about how to install and manage users with it.
+Users are managed by LDAP, in [this guide](https://www.openldap.org/doc/admin24/OpenLDAP-Admin-Guide.pdf) you'll learn about how to install and manage users with it.
 
 LDAP it's not necessary to deploy Jovial, but you will need a system of authentication supported by JupyterHub which attach users with them files by UID and can be used across all nodes (we encourage LDAP for this purpose) 
 
