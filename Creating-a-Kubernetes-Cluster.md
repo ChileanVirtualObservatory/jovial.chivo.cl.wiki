@@ -4,3 +4,5 @@ Most of the instructions here are from the official [Kubernetes Docs](https://ku
 **NOTE: This guide assumes that you are running the commands as the `root` user.**
 
 1. [Installing Kubernetes software](https://github.com/ChileanVirtualObservatory/jovial.chivo.cl/wiki/Installing-Kubernetes-software)
+
+2. [Initializing Master](https://github.com/ChileanVirtualObservatory/jovial.chivo.cl/wiki/Initialize-The-Master-Node)
