@@ -26,6 +26,8 @@ For the workers nodes:
 |10255 | Read-only Kubelet API (Heapster) |
 |30000-32767 | Default port range for NodePort Services |
 
+**The following steps must be done in all of the nodes of the cluster, master and workers**
+
 ## Installing docker
 
 #### Installing the `docker-ce` repository
@@ -92,4 +94,6 @@ Run the command `sysctl --system` to update the system configuration
 
 3. After all this steps you can enable the services: `systemctl enable docker` and `systemctl enable kubelet`
 
-### The kubelet is now restarting every few seconds, as it waits in a crashloop for kubeadm to tell it what to do.
+---
+
+The kubelet is now restarting every few seconds, as it waits in a crashloop for kubeadm to tell it what to do.
