@@ -3,6 +3,7 @@
 
 The host servers are 4 compute nodes with 2 CPUs Intel Xeon E5-2680 and 128 Gb of RAM each. 
 The storage is Huawei Oceanstor(NAS)
+All the hosts run CentOS 7 with kernel version 3.10.0-123.20.1.el7.x86_64
 
 ## Files and users
 ### File system
