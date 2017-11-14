@@ -79,3 +79,13 @@ Finally start the service: `systemctl start kubelet` and check that the service 
 #### System configuration
 
 1. By default docker sets the default policy of the `FORWARD` table to `DROP`, which causes problems of communication between kubernetes services and pods. Change the default policy to `ACCEPT`: `iptables -P FORWARD ACCEPT`
+
+2. Enable the `net.bridge.bridge-nf-call-iptables`:
+
+Create the file `/etc/sysctl.d/kube.conf` and add the following:
+```
+net.bridge.bridge-nf-call-ip6tables = 1
+net.bridge.bridge-nf-call-iptables = 1
+```
+
+Run the command `sysctl --system` to update the system configuration
