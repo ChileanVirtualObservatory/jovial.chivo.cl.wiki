@@ -1,0 +1,24 @@
+## Hardware and system 
+### Hardware
+
+The host servers are 4 compute nodes with 2 CPUs Intel Xeon E5-2680 and 128 Gb of RAM each. 
+The storage is Huawei Oceanstor(NAS)
+
+## Files and users
+### File system
+[The LustreFS Documentation](http://lustre.org/getting-started-with-lustre/) will show you how to install and use it.
+Is not necessary use LustreFS for Jovial implementation but you'll need a file system over a network (i.e NFS). Once you have one you need to mount the users' files **in a specific path** in every Kubernetes node.
+As an example we mount the files with
+```
+mount _OSS1_server_address_@o2ib:_OSS2_server_address_@o2ib:/lustrefs /mnt/lustrefs -t lustre
+
+```
+* Note: in this case, we have 2 OSS, the second is the failover of the first, and we mounted through Infiniband (o2ib) .
+
+* Note:  we mounted in /mnt/lustrefs all lustre data, the users' home are in /mnt/lustrefs/users/home/. This information will be used by JupyterHub later.
+
+### Users
+
+Users are managed by LDAP, in [this guide](https://www.openldap.org/doc/admin24/OpenLDAP-Admin-Guide.pdf) you'll learn about how to install and manage users with it.
+
+LDAP it's not necessary to deploy Jovial, but you will need a system of authentication supported by JupyterHub which attach users with them files by UID and can be used across all nodes (we encourage LDAP for this purpose) 
