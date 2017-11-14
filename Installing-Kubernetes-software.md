@@ -89,3 +89,7 @@ net.bridge.bridge-nf-call-iptables = 1
 ```
 
 Run the command `sysctl --system` to update the system configuration
+
+3. After all this steps you can enable the services: `systemctl enable docker` and `systemctl enable kubelet`
+
+### The kubelet is now restarting every few seconds, as it waits in a crashloop for kubeadm to tell it what to do.
