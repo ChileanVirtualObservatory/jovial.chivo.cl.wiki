@@ -4,5 +4,5 @@
 * [Hardware Infrastructure](https://github.com/ChileanVirtualObservatory/jovial.chivo.cl/wiki/Hardware-Infrastructure)
 * [Deploy the Kubernetes Cluster](https://github.com/ChileanVirtualObservatory/jovial.chivo.cl/wiki/Creating-a-Kubernetes-Cluster)
 * [Deploy Kubernetes Services]()
-* [Create Jovial Internal Configurations]()
+* [Create Jovial Internal Configurations](https://github.com/ChileanVirtualObservatory/jovial.chivo.cl/wiki/Creating-Jovial)
 * [Deploy Jovial]()
