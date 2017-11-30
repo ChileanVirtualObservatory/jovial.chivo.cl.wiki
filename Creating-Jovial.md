@@ -47,7 +47,7 @@ c.KubeSpawner.hub_connect_ip = '10.100.0.2'
 Here we specified that we use KubeSpawner, the single-user image spec is the one that [we use](https://github.com/ChileanVirtualObservatory/jovial.chivo.cl/blob/master/jovialuser/Dockerfile). Note that the image has to be built and pulled in the registry.
 
 * Note: We pull always the images in Kubernetes.
-* Note: We set a static ip address of the Hub. make sure that the hub always will have this ip address or in an event where Kubernete re-build the Hub, the address may change and the KubeSpawner may not found the Hub.
+* Note: We set an static ip address of the Hub. make sure that the hub always will have this ip address or in an event where Kubernete re-build the Hub, the address may change and the KubeSpawner may not found the Hub.
 
 ```
 c.KubeSpawner.environment = { 
