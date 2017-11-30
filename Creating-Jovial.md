@@ -4,7 +4,7 @@ Then with the namespace created you only have to deploy the [yaml of jovial](htt
 
 * Note: Make sure that the network specified in the yaml is the same as your jovial namespace.
 
-As you can see in the yaml we use a docker registry to have ours docker image, including the jupyterhub image. If you read [the "Installing Kubernetes Services" guide](https://github.com/ChileanVirtualObservatory/jovial.chivo.cl/wiki/) then you may have the docker registry. 
+As you can see in the yaml we use a docker registry to have ours docker images, including the jupyterhub image. If you read [the "Installing Kubernetes Services" guide](https://github.com/ChileanVirtualObservatory/jovial.chivo.cl/wiki/) then you may have the docker registry. 
 
 The dockerfile used to deploy jovial is [this](https://github.com/ChileanVirtualObservatory/jovial.chivo.cl/blob/master/hub/Dockerfile). to add it to the registry and build it you have to execute:
 
