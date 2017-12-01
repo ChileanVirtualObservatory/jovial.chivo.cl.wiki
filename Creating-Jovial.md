@@ -7,7 +7,7 @@ kubectl -n jovial describe serviceaccount jovial
 kubectl -n jovial describe secret jovial-token-<xxxx> #En el output se encuentra el <token>
 ```
 
-Next, you have to replace *secretName* and deploy: [yaml of jovial](https://github.com/ChileanVirtualObservatory/jovial.chivo.cl/blob/master/hub/deploy-hub.yaml)
+Next, you have to replace *secretName* and deploy using this [yaml of jovial](https://github.com/ChileanVirtualObservatory/jovial.chivo.cl/blob/master/hub/deploy-hub.yaml)
 
 * Note: Make sure that the network specified in the yaml is the same as your jovial namespace.
 
