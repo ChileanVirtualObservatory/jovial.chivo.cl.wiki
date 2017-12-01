@@ -5,4 +5,4 @@
 * [Deploy the Kubernetes Cluster](https://github.com/ChileanVirtualObservatory/jovial.chivo.cl/wiki/Creating-a-Kubernetes-Cluster)
 * [Deploy Kubernetes Services]()
 * [Create Jovial Internal Configurations](https://github.com/ChileanVirtualObservatory/jovial.chivo.cl/wiki/Creating-Jovial)
-* [Deploy Jovial](https://github.com/ChileanVirtualObservatory/jovial.chivo.cl/wiki/Deploy Jovial)
+* [Deploy Jovial](https://github.com/ChileanVirtualObservatory/jovial.chivo.cl/wiki/Deploy-Jovial)
