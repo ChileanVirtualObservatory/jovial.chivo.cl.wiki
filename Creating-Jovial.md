@@ -1,6 +1,13 @@
 Once you have deployed your Kubernete Cluster you have to add a jovial namespace and the services. This can be accomplished by using [this yaml](https://github.com/ChileanVirtualObservatory/jovial.chivo.cl/blob/master/jovial-rbac-settings.yaml).
 
-Then with the namespace created you only have to deploy the [yaml of jovial](https://github.com/ChileanVirtualObservatory/jovial.chivo.cl/blob/master/hub/deploy-hub.yaml)
+Next, you have to create service, serviceaccount and secret
+
+```
+kubectl -n jovial describe serviceaccount jovial
+kubectl -n jovial describe secret jovial-token-<xxxx> #En el output se encuentra el <token>
+```
+
+Next, you have to replace *secretName* and deploy: [yaml of jovial](https://github.com/ChileanVirtualObservatory/jovial.chivo.cl/blob/master/hub/deploy-hub.yaml)
 
 * Note: Make sure that the network specified in the yaml is the same as your jovial namespace.
 
